@@ -1,0 +1,8 @@
+fastapi==0.165.0
+uvicorn==0.55.0
+python-multipart==0.0.34
+Pillow==13.0.0
+torch==2.14.1
+torchvision==0.29.1
+httpx==0.29.0
+pytest==9.2.0

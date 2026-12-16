@@ -1,0 +1,64 @@
+{
+  "project": "Movie Genre Classification from Posters",
+  "model_version": "1.0",
+  "architecture": "convnext_tiny",
+  "source_dataset": "neha1703/movie-genre-from-its-poster",
+  "train_count": 22952,
+  "validation_count": 5738,
+  "num_classes": 23,
+  "target_genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Biography",
+    "Comedy",
+    "Crime",
+    "Documentary",
+    "Drama",
+    "Family",
+    "Fantasy",
+    "Film-Noir",
+    "History",
+    "Horror",
+    "Music",
+    "Musical",
+    "Mystery",
+    "Romance",
+    "Sci-Fi",
+    "Short",
+    "Sport",
+    "Thriller",
+    "War",
+    "Western"
+  ],
+  "threshold": 0.4,
+  "preprocessing": {
+    "color_mode": "RGB",
+    "size": 224,
+    "resize_method": "ImageOps.pad",
+    "interpolation": "BICUBIC",
+    "padding_color": [
+      16,
+      16,
+      16
+    ],
+    "normalize_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalize_std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "validation_metrics": {
+    "Macro-F1": 0.3240169565388639,
+    "Micro-F1": 0.45958407222311787,
+    "Macro-precision": 0.2764401816528948,
+    "Macro-recall": 0.4087116799779251,
+    "Exact match": 0.04897176716626002
+  },
+  "notes": "Порог подобран на validation; независимый test не использовался."
+}

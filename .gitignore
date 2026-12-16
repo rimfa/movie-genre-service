@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Секреты и настройки
+.env
+.env.*
+!.env.example
+
+# Логи
+*.log
+
+# Временные файлы
+*.tmp

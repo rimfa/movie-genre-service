@@ -1,0 +1,201 @@
+[
+  {
+    "imdbId": 950500,
+    "image_file": "etalon_images/950500.jpg",
+    "true_genres": [
+      "Horror",
+      "Mystery",
+      "Romance"
+    ],
+    "predicted_genres": [
+      "Drama",
+      "Fantasy",
+      "Mystery",
+      "Romance",
+      "Thriller"
+    ],
+    "probabilities": {
+      "Action": 0.096877,
+      "Adventure": 0.13229,
+      "Animation": 0.026406,
+      "Biography": 0.173849,
+      "Comedy": 0.047162,
+      "Crime": 0.110663,
+      "Documentary": 0.012194,
+      "Drama": 0.853913,
+      "Family": 0.185504,
+      "Fantasy": 0.494995,
+      "Film-Noir": 0.00011,
+      "History": 0.121061,
+      "Horror": 0.214856,
+      "Music": 0.027325,
+      "Musical": 0.048767,
+      "Mystery": 0.517998,
+      "Romance": 0.515163,
+      "Sci-Fi": 0.054803,
+      "Short": 0.009559,
+      "Sport": 0.001226,
+      "Thriller": 0.441974,
+      "War": 0.150403,
+      "Western": 0.004023
+    }
+  },
+  {
+    "imdbId": 378848,
+    "image_file": "etalon_images/378848.jpg",
+    "true_genres": [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "predicted_genres": [
+      "Action",
+      "Adventure",
+      "History",
+      "Sci-Fi",
+      "Thriller",
+      "War"
+    ],
+    "probabilities": {
+      "Action": 0.943556,
+      "Adventure": 0.710929,
+      "Animation": 0.102305,
+      "Biography": 0.028544,
+      "Comedy": 0.046551,
+      "Crime": 0.159479,
+      "Documentary": 0.168036,
+      "Drama": 0.230573,
+      "Family": 0.053899,
+      "Fantasy": 0.212069,
+      "Film-Noir": 0.000509,
+      "History": 0.603172,
+      "Horror": 0.337204,
+      "Music": 0.052231,
+      "Musical": 0.010288,
+      "Mystery": 0.16492,
+      "Romance": 0.00838,
+      "Sci-Fi": 0.864196,
+      "Short": 0.235284,
+      "Sport": 0.021045,
+      "Thriller": 0.526525,
+      "War": 0.768733,
+      "Western": 0.012528
+    }
+  },
+  {
+    "imdbId": 388201,
+    "image_file": "etalon_images/388201.jpg",
+    "true_genres": [
+      "Biography",
+      "Documentary"
+    ],
+    "predicted_genres": [
+      "Comedy",
+      "Documentary"
+    ],
+    "probabilities": {
+      "Action": 0.049497,
+      "Adventure": 0.101056,
+      "Animation": 0.077239,
+      "Biography": 0.296247,
+      "Comedy": 0.584034,
+      "Crime": 0.21917,
+      "Documentary": 0.580887,
+      "Drama": 0.337094,
+      "Family": 0.029368,
+      "Fantasy": 0.18743,
+      "Film-Noir": 0.052328,
+      "History": 0.032837,
+      "Horror": 0.228501,
+      "Music": 0.348645,
+      "Musical": 0.054702,
+      "Mystery": 0.330363,
+      "Romance": 0.195902,
+      "Sci-Fi": 0.169681,
+      "Short": 0.221519,
+      "Sport": 0.039269,
+      "Thriller": 0.17245,
+      "War": 0.074097,
+      "Western": 0.004849
+    }
+  },
+  {
+    "imdbId": 113133,
+    "image_file": "etalon_images/113133.jpg",
+    "true_genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "predicted_genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "probabilities": {
+      "Action": 0.381623,
+      "Adventure": 0.154823,
+      "Animation": 0.022032,
+      "Biography": 0.065128,
+      "Comedy": 0.854642,
+      "Crime": 0.128088,
+      "Documentary": 0.033149,
+      "Drama": 0.57332,
+      "Family": 0.09739,
+      "Fantasy": 0.076961,
+      "Film-Noir": 0.001681,
+      "History": 0.010694,
+      "Horror": 0.003403,
+      "Music": 0.129073,
+      "Musical": 0.027954,
+      "Mystery": 0.036425,
+      "Romance": 0.565899,
+      "Sci-Fi": 0.048137,
+      "Short": 0.038829,
+      "Sport": 0.045522,
+      "Thriller": 0.087564,
+      "War": 0.049222,
+      "Western": 0.003722
+    }
+  },
+  {
+    "imdbId": 1458175,
+    "image_file": "etalon_images/1458175.jpg",
+    "true_genres": [
+      "Crime",
+      "Drama",
+      "Romance"
+    ],
+    "predicted_genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "probabilities": {
+      "Action": 0.27513,
+      "Adventure": 0.024238,
+      "Animation": 0.002632,
+      "Biography": 0.365117,
+      "Comedy": 0.044266,
+      "Crime": 0.471862,
+      "Documentary": 0.212069,
+      "Drama": 0.754553,
+      "Family": 0.010249,
+      "Fantasy": 0.09187,
+      "Film-Noir": 0.001012,
+      "History": 0.201971,
+      "Horror": 0.142709,
+      "Music": 0.075312,
+      "Musical": 0.005512,
+      "Mystery": 0.708011,
+      "Romance": 0.128744,
+      "Sci-Fi": 0.598782,
+      "Short": 0.004434,
+      "Sport": 0.070816,
+      "Thriller": 0.844281,
+      "War": 0.021287,
+      "Western": 7.5e-05
+    }
+  }
+]
