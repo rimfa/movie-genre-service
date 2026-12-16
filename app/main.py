@@ -1,3 +1,4 @@
+
 import io
 import json
 from functools import lru_cache
@@ -15,7 +16,8 @@ from fastapi import FastAPI, File, UploadFile, HTTPException
 BASE_DIR = Path(__file__).resolve().parent.parent
 ARTIFACTS = BASE_DIR / "artifacts"
 
-SERVICE_VERSION = "1.1"
+SERVICE_VERSION = "1.2"
+API_VERSION = "v1"
 
 app = FastAPI(
     title="Movie Genre Classification API",
@@ -70,6 +72,7 @@ def health():
     return {
         "status": "ok",
         "service_version": SERVICE_VERSION,
+        "api_version": API_VERSION,
         "model_version": meta["model_version"]
     }
 
@@ -118,7 +121,13 @@ async def predict(file: UploadFile = File(...)):
         reverse=True
     )
 
+    with open(ARTIFACTS / "meta.json", encoding="utf-8") as f:
+        meta = json.load(f)
+
     return {
+        "service_version": SERVICE_VERSION,
+        "api_version": API_VERSION,
+        "model_version": meta["model_version"],
         "model": checkpoint["architecture"],
         "threshold": threshold,
         "predictions": predictions

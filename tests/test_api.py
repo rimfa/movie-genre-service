@@ -1,5 +1,6 @@
-from pathlib import Path
+
 import sys
+from pathlib import Path
 
 import pytest
 from fastapi.testclient import TestClient
@@ -20,8 +21,12 @@ def test_health(client):
     response = client.get("/health")
 
     assert response.status_code == 200
-    assert response.json()["status"] == "ok"
-    assert response.json()["model_version"] == "1.0"
+
+    data = response.json()
+    assert data["status"] == "ok"
+    assert data["service_version"] == "1.2"
+    assert data["api_version"] == "v1"
+    assert data["model_version"] == "1.0"
 
 
 def test_model_info(client):
@@ -33,6 +38,7 @@ def test_model_info(client):
     assert data["architecture"] == "convnext_tiny"
     assert data["num_classes"] == 23
     assert data["threshold"] == 0.4
+    assert data["model_version"] == "1.0"
 
 
 def test_predict_success(client):
@@ -47,7 +53,12 @@ def test_predict_success(client):
     assert response.status_code == 200
 
     data = response.json()
+
+    assert data["service_version"] == "1.2"
+    assert data["api_version"] == "v1"
+    assert data["model_version"] == "1.0"
     assert data["model"] == "convnext_tiny"
+    assert data["threshold"] == 0.4
 
     predicted_genres = {
         item["genre"] for item in data["predictions"]
