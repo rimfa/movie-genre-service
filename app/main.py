@@ -1,4 +1,3 @@
-
 import io
 import json
 from functools import lru_cache
@@ -16,7 +15,12 @@ from fastapi import FastAPI, File, UploadFile, HTTPException
 BASE_DIR = Path(__file__).resolve().parent.parent
 ARTIFACTS = BASE_DIR / "artifacts"
 
-app = FastAPI(title="Movie Genre Classification API")
+SERVICE_VERSION = "1.1"
+
+app = FastAPI(
+    title="Movie Genre Classification API",
+    version=SERVICE_VERSION
+)
 
 
 @lru_cache(maxsize=1)
@@ -65,6 +69,7 @@ def health():
 
     return {
         "status": "ok",
+        "service_version": SERVICE_VERSION,
         "model_version": meta["model_version"]
     }
 

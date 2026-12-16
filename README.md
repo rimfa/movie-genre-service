@@ -129,4 +129,70 @@ https://www.kaggle.com/datasets/neha1703/movie-genre-from-its-poster
 
 Для хранения весов используется Git LFS.
 
-Демонстрация отката модели на предыдущую версию выполняется отдельно.
+
+## Демонстрация отката версии сервиса
+
+Для проверки механизма rollback были подготовлены два Docker-образа:
+
+- `movie-genre-service:v1.0` — исходная рабочая версия API.
+- `movie-genre-service:v1.1` — обновлённая версия API с полем `service_version`.
+
+Версия обученной модели в обоих случаях — 1.0.
+
+### Запуск v1.1
+
+```bash
+docker run --rm -d -p 8000:8000 \
+  --name movie-genre-api-v11 movie-genre-service:v1.1
+```
+
+Проверка:
+
+```bash
+curl http://localhost:8000/health
+```
+
+Результат:
+
+```json
+{
+  "status": "ok",
+  "service_version": "1.1",
+  "model_version": "1.0"
+}
+```
+
+### Откат на v1.0
+
+Останавливаем обновлённый сервис:
+
+```bash
+docker stop movie-genre-api-v11
+```
+
+Запускаем предыдущую версию:
+
+```bash
+docker run --rm -d -p 8000:8000 \
+  --name movie-genre-api-v10 movie-genre-service:v1.0
+```
+
+Проверяем восстановленную версию:
+
+```bash
+curl http://localhost:8000/health
+```
+
+Полученный результат:
+
+```json
+{
+  "status": "ok",
+  "model_version": "1.0"
+}
+```
+
+HTTP-статус: 200 OK.
+
+**Результат:** откат развёртывания с версии сервиса 1.1 на 1.0 выполнен успешно. Работоспособность API после отката подтверждена.
+
